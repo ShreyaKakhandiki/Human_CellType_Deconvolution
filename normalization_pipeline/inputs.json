@@ -1,0 +1,18 @@
+{
+  "gene_panel": "data/processed/dk86/deconvolution/top2000_genes.csv",
+  "reference": "data/processed/dk86/deconvolution/signature_genes_x_subclasses.csv",
+  "atlases": {
+    "dk86": {
+      "target": "data/processed/dk86/deconvolution/mixture_genes_x_DK86.csv",
+      "metadata": "results/deconvolution/dk86_top2000/run_20261104T081955353253Z/validation/region_metadata.csv",
+      "label_field": "",
+      "abagen_config": "data/processed/dk86/DK86_abagen_run_config.json"
+    },
+    "bn": {
+      "target": "results/deconvolution/bn_top2000/experiment_20261106T225127Z_2933631_1171066/prepared/mixture_genes_x_BN246.csv",
+      "metadata": "results/deconvolution/bn_top2000/experiment_20261106T225127Z_2933631_1171066/prepared/BN246_info.csv",
+      "label_field": "label",
+      "abagen_config": "results/deconvolution/bn_top2000/experiment_20261106T225127Z_2933631_1171066/prepared/BN246_abagen_run_config.json"
+    }
+  }
+}
